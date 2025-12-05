@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\s248029\\Documents\\Unreal Projects\\TurnBasedSystemProject\\TurnBasedSystem\\Source\\TurnBasedSystem\\TurnBasedSystem.Build.cs",
+		"C:\\Users\\s248029\\Documents\\Unreal Projects\\TurnBasedSystemProject\\TurnBasedSystem\\Source\\TurnBasedSystem.Target.cs",
+		"C:\\Users\\s248029\\Documents\\Unreal Projects\\TurnBasedSystemProject\\TurnBasedSystem\\Source\\TurnBasedSystemEditor.Target.cs"
+	],
+	"EngineVersion": "5.4.4"
+}

@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\s248029\\documents\\unreal projects\\turnbasedsystemproject\\turnbasedsystem\\intermediate\\build\\win64\\unrealeditor\\inc\\turnbasedsystem\\uht\\turnbasedsystemgamemode.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\s248029\\documents\\unreal projects\\turnbasedsystemproject\\turnbasedsystem\\intermediate\\build\\win64\\x64\\turnbasedsystemeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\s248029\\documents\\unreal projects\\turnbasedsystemproject\\turnbasedsystem\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\turnbasedsystem\\definitions.turnbasedsystem.h",
+            "c:\\users\\s248029\\documents\\unreal projects\\turnbasedsystemproject\\turnbasedsystem\\source\\turnbasedsystem\\turnbasedsystemgamemode.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "c:\\users\\s248029\\documents\\unreal projects\\turnbasedsystemproject\\turnbasedsystem\\intermediate\\build\\win64\\unrealeditor\\inc\\turnbasedsystem\\uht\\turnbasedsystemgamemode.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

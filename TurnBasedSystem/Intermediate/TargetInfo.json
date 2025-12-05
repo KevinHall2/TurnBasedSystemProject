@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "TurnBasedSystem",
+			"Path": "..\\Source\\TurnBasedSystem.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "TurnBasedSystemEditor",
+			"Path": "..\\Source\\TurnBasedSystemEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

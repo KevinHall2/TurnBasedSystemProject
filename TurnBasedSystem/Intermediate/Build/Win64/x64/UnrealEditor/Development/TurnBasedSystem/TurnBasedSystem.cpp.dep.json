@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\s248029\\documents\\unreal projects\\turnbasedsystemproject\\turnbasedsystem\\source\\turnbasedsystem\\turnbasedsystem.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\s248029\\documents\\unreal projects\\turnbasedsystemproject\\turnbasedsystem\\intermediate\\build\\win64\\x64\\turnbasedsystemeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\s248029\\documents\\unreal projects\\turnbasedsystemproject\\turnbasedsystem\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\turnbasedsystem\\definitions.turnbasedsystem.h",
+            "c:\\users\\s248029\\documents\\unreal projects\\turnbasedsystemproject\\turnbasedsystem\\source\\turnbasedsystem\\turnbasedsystem.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
